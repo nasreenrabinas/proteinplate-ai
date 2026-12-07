@@ -1,0 +1,4 @@
+.env
+langsmith-env/
+venv/
+__pycache__/
